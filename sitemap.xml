@@ -231,4 +231,25 @@
     <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/positions/campaign-approach/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/positions/campaign-approach/" />
   </url>
+  <url>
+    <loc>https://tiffanyboccieri.com/positions/before-election-day/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/positions/before-election-day/" />
+  </url>
+  <url>
+    <loc>https://tiffanyboccieri.com/es/positions/before-election-day/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/positions/before-election-day/" />
+  </url>
+  <url>
+    <loc>https://tiffanyboccieri.com/fa/positions/before-election-day/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/positions/before-election-day/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/positions/before-election-day/" />
+  </url>
 </urlset>
