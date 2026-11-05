@@ -76,7 +76,7 @@ The site is built to load fast on poor connections, so keep it light:
   `style.css` with `font-display: swap`. Every page preloads its main fonts (two for
   Latin pages, one for Farsi). Do not add Google Fonts or other external scripts or
   stylesheets.
-- **Images are WebP.** The hero is a plain magenta background (no photo); the about photo uses
+- **Images are WebP.** The hero is magenta with faint CSS diagonal stripes and a soft gradient (no photo); the about photo uses
   `headshot-480.webp` / `headshot-800.webp` with `srcset` and lazy loading. The original
   JPEGs stay in `assets/` as sources (`headshot.jpg` is also the social-share image).
 - **Share cards.** Every page that is shared (the home page, the Research indexes and each post) has a 1200x630 social-share image in

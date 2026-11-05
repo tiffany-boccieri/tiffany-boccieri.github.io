@@ -253,6 +253,11 @@ a {
 .hero {
   position: relative;
   background-color: var(--magenta);
+  /* Faint diagonal stripes over a soft glow (top right) and shade (bottom left); pure CSS, no image. */
+  background-image:
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0 14px, transparent 14px 28px),
+    radial-gradient(ellipse 60% 90% at 92% 0%, rgba(255, 255, 255, 0.12), transparent 60%),
+    radial-gradient(ellipse 70% 85% at 0% 100%, rgba(110, 34, 66, 0.5), transparent 60%);
   color: var(--white);
   padding: 64px 0 72px;
   overflow: hidden;
