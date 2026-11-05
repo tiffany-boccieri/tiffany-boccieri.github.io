@@ -2,24 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tiffanyboccieri.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/" />
-    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/" />
-  </url>
-  <url>
-    <loc>https://tiffanyboccieri.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/" />
-    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/" />
-  </url>
-  <url>
-    <loc>https://tiffanyboccieri.com/fa/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/" />
-    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/" />
   </url>
   <url>
     <loc>https://tiffanyboccieri.com/positions/</loc>
@@ -251,5 +233,26 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/positions/before-election-day/" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/positions/before-election-day/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/positions/before-election-day/" />
+  </url>
+  <url>
+    <loc>https://tiffanyboccieri.com/positions/election-note/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/positions/election-note/" />
+  </url>
+  <url>
+    <loc>https://tiffanyboccieri.com/es/positions/election-note/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/positions/election-note/" />
+  </url>
+  <url>
+    <loc>https://tiffanyboccieri.com/fa/positions/election-note/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tiffanyboccieri.com/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tiffanyboccieri.com/es/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://tiffanyboccieri.com/fa/positions/election-note/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tiffanyboccieri.com/positions/election-note/" />
   </url>
 </urlset>

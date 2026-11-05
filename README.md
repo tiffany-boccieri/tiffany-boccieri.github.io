@@ -1,9 +1,9 @@
 # tiffany-boccieri.github.io
 
-Tiffany Boccieri's site: Laguna Hills, District 4. It began as her 2026 City
-Council campaign site; after the November 3, 2026 election it carries her
-thank-you note, keeps the 2026 campaign research online as a dated record, and
-hosts occasional new posts on City Council decisions (English only).
+Tiffany Boccieri's personal site. It began as her 2026 Laguna Hills City Council
+campaign site. After the November 3, 2026 election it became a simple home page
+plus a Research section: the issues she follows, her election note, the 2026
+campaign posts kept online as a dated record, and occasional new posts.
 Plain static HTML/CSS — no build step, no framework.
 
 The campaign-era site is preserved at the git tag `election-day-2026`.
@@ -23,9 +23,9 @@ Then open http://localhost:8000 in a browser. Stop the server with Ctrl+C.
 
 ## Structure
 
-- `index.html` — the English home page: thank-you note (`#thanks`), about, issues, contact
-- `es/index.html`, `fa/index.html` — Spanish and Farsi (right-to-left) thank-you pages, frozen
-- `positions/` — the research section, shown as "Research" (`index.html` plus one folder per post); `es/positions/` and `fa/positions/` hold the frozen 2026 translations
+- `index.html` — the home page (English only): hero, about, contact. It deliberately names no place; Laguna Hills and District 4 live in the Research section
+- `es/index.html`, `fa/index.html` — redirects to `/es/positions/` and `/fa/positions/` (kept so old shared links work)
+- `positions/` — the Research section (`index.html` with the issue cards and the post list, plus one folder per post, including `election-note/`); `es/positions/` and `fa/positions/` hold the Spanish and Farsi versions
 - `style.css` — all styles, shared by every language
 - `sitemap.xml` — every page, with `hreflang` alternates for the 2026 translated pages
 - `assets/` — images
@@ -33,9 +33,11 @@ Then open http://localhost:8000 in a browser. Stop the server with Ctrl+C.
 
 ## Languages
 
+Translations exist only in the Research section. The home page is English only.
 Spanish and Farsi were maintained through the 2026 campaign and are now frozen:
-`/es/` and `/fa/` carry the translated thank-you note, and every 2026 post keeps
-its translation with a translated "2026 campaign archive" banner. New content is
+the election note and every 2026 post keep their translations (the posts with a
+translated "2026 campaign archive" banner), and `/es/` and `/fa/` redirect to the
+translated Research indexes. New content is
 English only, with no `hreflang` alternates. Keep the frozen pages working
 (links, email address, stylesheet version) but do not add new translations.
 
@@ -60,11 +62,10 @@ drop the `hreflang` links, then add the page (with its date) to
 `positions/index.html` and `sitemap.xml` and link it from the matching issue card
 on the home page. Every factual claim needs a source in the page's Sources list.
 
-## Campaign disclosure
+## Footer
 
-Pages still carry the "Paid for by Tiffany Boccieri for Laguna Hills City Council
-2026" line until the committee files its termination (Form 410). After that,
-replace it on every page with a plain copyright line for Tiffany Boccieri.
+The site is not paid for by the campaign committee, so pages carry no "Paid for by"
+line, only a copyright line for Tiffany Boccieri. Share cards carry none either.
 
 ## Performance (weak mobile signal)
 
@@ -75,14 +76,11 @@ The site is built to load fast on poor connections, so keep it light:
   `style.css` with `font-display: swap`. Every page preloads its main fonts (two for
   Latin pages, one for Farsi). Do not add Google Fonts or other external scripts or
   stylesheets.
-- **Images are WebP.** The hero uses `hero-720.webp` on phones (a centred slice, which
-  is all `cover` shows there) and `hero-1280.webp` on wider screens; the about photo uses
+- **Images are WebP.** The hero is a plain magenta background (no photo); the about photo uses
   `headshot-480.webp` / `headshot-800.webp` with `srcset` and lazy loading. The original
   JPEGs stay in `assets/` as sources (`headshot.jpg` is also the social-share image).
-  The hero's overlay colour was calibrated so the average colour is exactly `#B7396E`;
-  re-check that if the photo is re-encoded.
-- **Share cards.** Every page that is shared (home pages, the Positions index and each position) has a 1200x630 social-share image in
-  `assets/share/<page>-<lang>.jpg` (headline, headshot, brand line and the small "Paid for by" line; regenerate with `make_share_cards.py`, kept outside the repo), referenced by
+- **Share cards.** Every page that is shared (the home page, the Research indexes and each post) has a 1200x630 social-share image in
+  `assets/share/<page>-<lang>.jpg` (eyebrow, headline, headshot and brand line; regenerate with `make_share_cards.py`, kept outside the repo), referenced by
   `og:image` and `twitter:image`. The cards show the page headline, so if a position's title changes, regenerate its
   three cards (English, Spanish, Farsi). `headshot.jpg` stays as the Person image in the structured data.
 - Keep `width`/`height` on new images and use `loading="lazy"` below the fold.

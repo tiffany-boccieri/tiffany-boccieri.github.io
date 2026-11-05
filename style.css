@@ -253,40 +253,16 @@ a {
 .hero {
   position: relative;
   background-color: var(--magenta);
-  background-image: linear-gradient(rgba(201, 44, 106, 0.82), rgba(201, 44, 106, 0.82)),
-    url("assets/hero-720.webp");
-  background-size: cover;
-  background-position: center;
   color: var(--white);
   padding: 64px 0 72px;
   overflow: hidden;
-}
-
-/* Phones get a centred slice of the photo (all that "cover" shows there); wider screens get the full frame. */
-@media (min-width: 601px) {
-  .hero {
-    background-image: linear-gradient(rgba(201, 44, 106, 0.82), rgba(201, 44, 106, 0.82)),
-      url("assets/hero-1280.webp");
-  }
 }
 
 .hero-copy {
   max-width: 900px;
 }
 
-.photo-credit {
-  position: relative;
-  z-index: 1;
-  margin: 8px 24px 0;
-  text-align: end;
-  font-size: 0.7rem;
-  color: rgba(255, 255, 255, 0.65);
-}
 
-.photo-credit a {
-  color: rgba(255, 255, 255, 0.85);
-  text-decoration: underline;
-}
 
 .hero h1 {
   font-size: clamp(2.2rem, 5vw, 3.8rem);
